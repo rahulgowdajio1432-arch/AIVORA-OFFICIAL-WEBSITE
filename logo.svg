@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">AIVORA logo</title><desc id="desc">A geometric blue, cyan and violet AI brain above an open book.</desc>
+<defs>
+ <linearGradient id="brain" x1="34" y1="25" x2="220" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#69edff"/><stop offset=".48" stop-color="#658fff"/><stop offset="1" stop-color="#b28bff"/></linearGradient>
+ <linearGradient id="book" x1="38" y1="157" x2="218" y2="232" gradientUnits="userSpaceOnUse"><stop stop-color="#65eaff"/><stop offset="1" stop-color="#a58aff"/></linearGradient>
+ <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g fill="none" stroke="url(#brain)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+ <path d="M128 48c-12-18-39-19-53-4-15 1-27 14-27 30-17 13-18 38-3 52-7 19 4 40 23 45 8 17 30 23 47 13l13-10"/>
+ <path d="M128 48c12-18 39-19 53-4 15 1 27 14 27 30 17 13 18 38 3 52 7 19-4 40-23 45-8 17-30 23-47 13l-13-10"/>
+ <path d="M128 48v126M76 75l25 15-2 25-24 13M180 75l-25 15 2 25 24 13M68 151l26-4 15 19M188 151l-26-4-15 19M104 54l7 23-13 16M152 54l-7 23 13 16"/>
+ <path d="M88 119l17 8M168 119l-17 8M128 91v26"/>
+</g>
+<g fill="none" stroke="url(#book)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M128 190c-23-17-54-22-88-13v43c34-8 65-3 88 14 23-17 54-22 88-14v-43c-34-9-65-4-88 13Z"/>
+ <path d="M128 190v44M57 191c19-2 36 1 51 8M199 191c-19-2-36 1-51 8"/>
+</g>
+<path d="M128 20v12M122 26h12" stroke="#72eaff" stroke-width="4" stroke-linecap="round"/>
+</svg>
