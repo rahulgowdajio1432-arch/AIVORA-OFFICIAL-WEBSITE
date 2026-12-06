@@ -1,0 +1,8 @@
+{
+  "appId": "com.aivora.app",
+  "versionCode": 1,
+  "versionName": "1.0",
+  "apkUrl": "https://aivora.vrtechsolutions24.in/app-release.apk",
+  "releaseNotes": "AIVORA initial public release.",
+  "minSupportedVersionCode": 1
+}
