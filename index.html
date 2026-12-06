@@ -78,12 +78,30 @@
     </section>
 
     <section class="support wrap" id="support">
-      <div class="support-card">
-        <div class="feature-icon">♡</div>
+      <div class="support-heading">
         <p class="eyebrow">WE’RE HERE TO HELP</p>
         <h2>Customer <span>Support</span></h2>
-        <p>Need help installing AIVORA, using a feature or sharing feedback? We welcome your questions and suggestions.</p>
-        <p class="support-note">Our official support contact details will be published here before the public launch. Please check back for updates.</p>
+        <p>Questions, feedback or need help with AIVORA? Contact our team or send an enquiry.</p>
+      </div>
+      <div class="support-contact-grid">
+        <a class="contact-tile" href="tel:+918970240304"><span class="contact-icon">☎</span><span><small>CALL SUPPORT</small><strong>+91 89702 40304</strong></span></a>
+        <a class="contact-tile" href="https://wa.me/918970240304?text=Hello%20AIVORA%20Support%2C%20I%20need%20help." target="_blank" rel="noopener"><span class="contact-icon">✆</span><span><small>WHATSAPP SUPPORT</small><strong>Chat with us</strong></span></a>
+        <div class="contact-tile email-tile"><span class="contact-icon">✉</span><span><small>EMAIL SUPPORT</small><strong>Email address coming soon</strong></span></div>
+      </div>
+      <div class="enquiry-card">
+        <p class="eyebrow">SEND US A MESSAGE</p>
+        <h3>Enquiry Form</h3>
+        <p>Your enquiry will open in WhatsApp so our support team can respond.</p>
+        <form id="enquiry-form">
+          <div class="enquiry-fields">
+            <label>Your name<input name="name" type="text" placeholder="Enter your name" required></label>
+            <label>Email address<input name="email" type="email" placeholder="Enter your email" required></label>
+            <label>Mobile number<input name="mobile" type="tel" placeholder="Enter your mobile number" required></label>
+            <label>Enquiry type<select name="subject" required><option value="">Select enquiry type</option><option>App installation</option><option>AI Chat or Voice Support</option><option>Study Tools</option><option>Feedback or Suggestion</option><option>Other</option></select></label>
+            <label class="message-field">Your message<textarea name="message" rows="4" placeholder="How can we help you?" required></textarea></label>
+          </div>
+          <button class="button primary enquiry-submit" type="submit">Send Enquiry on WhatsApp <span>→</span></button>
+        </form>
       </div>
     </section>
 
@@ -104,6 +122,21 @@
     <span>© <span id="year"></span> AIVORA. All rights reserved.</span>
     <a href="#support">Customer Support</a>
   </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiry-form').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const data = new FormData(this);
+      const message = [
+        'AIVORA Website Enquiry',
+        'Name: ' + data.get('name'),
+        'Email: ' + data.get('email'),
+        'Mobile: ' + data.get('mobile'),
+        'Enquiry: ' + data.get('subject'),
+        'Message: ' + data.get('message')
+      ].join('\\n');
+      window.open('https://wa.me/918970240304?text=' + encodeURIComponent(message), '_blank', 'noopener');
+    });
+  </script>
 </body>
 </html>
